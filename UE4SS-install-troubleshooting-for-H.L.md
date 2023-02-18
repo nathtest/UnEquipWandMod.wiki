@@ -15,3 +15,11 @@ A correct UE4SS log should look like this :
 If a mod has enable.txt in his root folder, you do not need to edit mods.txt !
 
 enabled.txt automatically enable the mod in UE4SS.
+
+You will see in UE4SS log : 
+
+> Starting mods (from enabled.txt, no defined load order)...
+
+> Mod 'UnEquipWandMod' has enabled.txt, starting mod.
+
+If you see those line it means the mod has correctly loaded into the game.
