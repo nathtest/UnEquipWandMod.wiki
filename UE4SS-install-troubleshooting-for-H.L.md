@@ -1,3 +1,4 @@
+Download [UE4SS_Xinput_v2.3.1.zip](https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v2.3.1-Hotfix/UE4SS_Xinput_v2.3.1.zip) and extract it to Hogwarts Legacy\Phoenix\Binaries\Win64.
 
 A correct first UE4SS install for H.L should look like this : 
 
