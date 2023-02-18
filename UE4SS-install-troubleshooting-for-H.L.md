@@ -16,7 +16,7 @@ Download [UE4SS_Xinput_v2.3.1.zip](https://github.com/UE4SS-RE/RE-UE4SS/releases
 
 ### Mod install
 
-If a mod has enable.txt in his root folder, you do not need to edit mods.txt !
+If a mod has **enable.txt** in his root folder, you do not need to **edit** mods.txt !
 
 enabled.txt automatically enable the mod in UE4SS.
 
