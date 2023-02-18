@@ -33,3 +33,5 @@ If you see those line it means the mod has correctly loaded into the game.
 Sometimes UE4SS crash and chroma sdk is in error.
 
 You need to kill the game and kill UE4report in your Task manager.
+
+### UE4SS is in beta state so it can be unstable !
